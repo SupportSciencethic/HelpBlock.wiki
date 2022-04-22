@@ -140,3 +140,31 @@ Exemple ci-dessous:
 _Ici, on définie une variable "compteur" à 0. Pendant 10 fois, on incrémente de 1 la variable, Si "compteur" est égale à 5, on envoie sur la sortie audio une mélodie composée de différentes notes égale à une fréquence dans la librairie._
 
 ***
+
+## TP Radar de recul
+### Fonctionnement
+Ce TP permet de simuler, avec les modules Plug'Uino®, un radar de recule.
+Il utilise les deux modules suivant:
+  * Le Télémètre :
+
+<img src="https://user-images.githubusercontent.com/104063636/164706081-8efd4a3c-f890-4c2d-8381-95db21775125.png" width="300" height="200">
+
+  * L'une des deux sorties audio :  
+
+<img src="https://user-images.githubusercontent.com/104063636/164737925-2dabf3a9-414a-472b-b928-a20d3736933e.png" width="300" height="200">
+<img src="https://user-images.githubusercontent.com/104063636/164738279-211b108a-9cd8-4a88-a17e-4f03d27d5a54.png" width="300" height="200">
+
+Lorsqu'on se rapproche à 20 centimètres, et de plus en plus près, la période d'exécution se réduit et le son est de plus en plus rapide.
+ 
+### Utilisation
+Lorsque l'on dépose le bloc, on choisi le port sur lequel est branché la sortie audio, ainsi que le télémètre.
+
+![image](https://user-images.githubusercontent.com/104063636/164743932-ca87b832-c1b0-46bc-8c40-ef4922967aaf.png)
+
+Une fois lancé, le télémètre envoie sa valeur à l'application pour visualiser la distance. 
+
+<img src="https://user-images.githubusercontent.com/104063636/164744549-b87d26ba-6797-41a4-bc6e-ca10a3932ea4.png" width="400" height="200">
+
+
+***
+

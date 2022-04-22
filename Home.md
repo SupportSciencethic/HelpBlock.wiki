@@ -7,5 +7,5 @@
 
 Vous trouverez de l'aide pour réaliser les TPs ainsi que de comprendre la logique d'utilisation de l'application.
 
-![sciencethic_logo_simplifiedColor](https://user-images.githubusercontent.com/104063636/164689564-397aba5c-c476-46d4-b106-db05a541117f.svg)
+<img src="https://user-images.githubusercontent.com/104063636/164689564-397aba5c-c476-46d4-b106-db05a541117f.svg" width="200" height="200">
 

@@ -1,0 +1,11 @@
+# Bibliothèque de blocs Plug'Uino® Py
+
+**Sciencéthic** a développé, pour vous aider dans la programmation, un panel de blocs afin de réaliser des programmes compatible Plug'Uino® Py :
+
+   * Capteurs
+   * TPs
+
+Vous trouverez de l'aide pour réaliser les TPs ainsi que de comprendre la logique d'utilisation de l'application.
+
+![sciencethic_logo_simplifiedColor](https://user-images.githubusercontent.com/104063636/164689564-397aba5c-c476-46d4-b106-db05a541117f.svg)
+

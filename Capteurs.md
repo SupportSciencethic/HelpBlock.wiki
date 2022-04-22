@@ -56,7 +56,7 @@ Bien entendu, ce bloc seul ne renverra qu'une seule valeur.
 
 
 ***
-## Capteur Digital
+## Capteurs Digital
 
 ### Télemètre à ulstasons
 

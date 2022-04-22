@@ -1,4 +1,4 @@
-# Bloc
+# Blocs
 
 ## Capteur Analogique
 ### Capteur de température

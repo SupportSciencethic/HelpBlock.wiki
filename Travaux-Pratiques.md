@@ -46,6 +46,20 @@ L'onglet "Entrée Clavier" sera utile dans ce TP afin de pouvoir entrée la vale
 ![image](https://user-images.githubusercontent.com/104063636/164716699-9d2fca89-7dc9-4953-9bcf-15efc4bafe55.png)
 
 Lorsque les fenêtres qui vous intéressent sont ouvertes, il suffit de lancer le programme, puis de rentrée les valeurs de la distance dans l'onglet prévu pour :
+
 ![image](https://user-images.githubusercontent.com/104063636/164730549-4991c760-af22-4bde-8935-4bbe7be94a8d.png)
 
 La valeur de retour est affichée sur le graphique ainsi que sur l'afficheur "Gros Chiffre"
+
+
+***
+## TP loi hydrostatique
+### Introduction
+Ce TP permet de faire la relation entre la pression et la profondeur. La pression augmente avec la profondeur.
+
+<img src="https://user-images.githubusercontent.com/104063636/164731506-30f3d366-393b-4cb5-82fa-fab3fbd6589c.png" width="300" height="200">
+<img src="https://user-images.githubusercontent.com/104063636/164731570-4c4ac037-4baf-45d9-b232-1edf10bb1422.png" width="200" height="300">
+
+### Fonctionnement 
+
+

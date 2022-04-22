@@ -49,9 +49,21 @@ Le Connecteur SATA / banane 0V-5V (Réf 651 056), se branche sur une entrée ana
 
 <img src="https://user-images.githubusercontent.com/104063636/164703136-d82924dd-2f55-4226-aaeb-3b79a0bbae89.png" width="300" height="200">
 
-Le code retourné quand on tire ce bloc permet d'aller lire une valeur sur le port choisi (A0,A1 ...) que le capteur renvoi, traiter la valeur avec une fonction de transfert pour la formater en **V**, puis la renvoyer à l'application Web.
+Le code retourné quand on tire ce bloc permet d'aller lire une valeur sur le port choisi (A0,A1 ...) que le capteur renvoi, traiter la valeur avec une fonction de transfert pour la formater en **Volt**, puis la renvoyer à l'application Web.
 Bien entendu, ce bloc seul ne renverra qu'une seule valeur.
 
 <img src="https://user-images.githubusercontent.com/104063636/164703507-f0c99ce3-b360-4a82-8470-d74aa104287e.png" width="350" height="80">
 
 
+***
+
+### Télemètre à ulstasons
+
+Le Télemètre à ulstasons (Réf 651 049), se branche sur une entrée analogique PWM (port rouge) de la Plug'Uino® Py
+
+<img src="https://user-images.githubusercontent.com/104063636/164706081-8efd4a3c-f890-4c2d-8381-95db21775125.png" width="300" height="200">
+
+Le code retourné quand on tire ce bloc permet d'aller lire une valeur sur le port choisi (D2,D3 ...) que le capteur renvoi, traiter la valeur avec une fonction de transfert pour la formater en **Mètre**, puis la renvoyer à l'application Web.
+Bien entendu, ce bloc seul ne renverra qu'une seule valeur.
+
+<img src="https://user-images.githubusercontent.com/104063636/164706448-9cce54c2-66c8-44e4-b2fb-cd3a93d847f6.png" width="350" height="100">

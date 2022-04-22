@@ -17,7 +17,7 @@ Bien entendu, ce bloc seul ne renverra qu'une seule valeur.
 
 Le capteur de pression -1000hPa/+2000hPa (Réf 651 055), se branche sur une entrée analogique (port bleu) de la Plug'Uino® Py
 
-<img src="https://user-images.githubusercontent.com/104063636/164701024-f8817578-c200-45f1-85f2-5e653ba4ddc8.png" width="200" height="200">
+<img src="https://user-images.githubusercontent.com/104063636/164701024-f8817578-c200-45f1-85f2-5e653ba4ddc8.png" width="300" height="200">
 
 Le code retourné quand on tire ce bloc permet d'aller lire une valeur sur le port choisi (A0,A1 ...) que le capteur renvoi, traiter la valeur avec une fonction de transfert pour la formater en **hPa**, puis la renvoyer à l'application Web.
 Bien entendu, ce bloc seul ne renverra qu'une seule valeur.

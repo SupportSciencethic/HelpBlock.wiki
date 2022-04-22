@@ -67,3 +67,16 @@ Le code retourné quand on tire ce bloc permet d'aller lire une valeur sur le po
 Bien entendu, ce bloc seul ne renverra qu'une seule valeur.
 
 <img src="https://user-images.githubusercontent.com/104063636/164706448-9cce54c2-66c8-44e4-b2fb-cd3a93d847f6.png" width="350" height="100">
+
+***
+
+## Blocs Acquisitions
+
+### Acquisition Durée définie
+
+L'instruction du bloc Acquisition permet de boucler un capteur.
+
+<img src="https://user-images.githubusercontent.com/104063636/164707833-caf5f483-4955-43e6-b212-659e5554c67c.png" width="350" height="200">
+
+Ici, on demande à la Plug'Uino® Py:
+   * Pendant 20 secondes, d'exécuter l'acquisition du télémètre à une fréquence de 100 ms

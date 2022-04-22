@@ -56,10 +56,11 @@ Bien entendu, ce bloc seul ne renverra qu'une seule valeur.
 
 
 ***
+## Capteur Digital
 
 ### Télemètre à ulstasons
 
-Le Télemètre à ulstasons (Réf 651 049), se branche sur une entrée analogique PWM (port rouge) de la Plug'Uino® Py
+Le Télemètre à ulstasons (Réf 651 049), se branche sur une entrée digital (port rouge) de la Plug'Uino® Py
 
 <img src="https://user-images.githubusercontent.com/104063636/164706081-8efd4a3c-f890-4c2d-8381-95db21775125.png" width="300" height="200">
 

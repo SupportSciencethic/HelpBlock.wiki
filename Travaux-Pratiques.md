@@ -19,6 +19,7 @@ L'onglet "Entrée Clavier" sera utile dans ce TP afin de pouvoir entrée la vale
 ![image](https://user-images.githubusercontent.com/104063636/164716699-9d2fca89-7dc9-4953-9bcf-15efc4bafe55.png)
 
 Lorsque les fenêtres qui vous intéressent sont ouvertes, il suffit de lancer le programme, puis de rentrée les valeurs de la distance dans l'onglet prévu pour.
+
 ![image](https://user-images.githubusercontent.com/104063636/164717499-4586ffdd-87df-4f57-b4c5-6c53163e5b12.png)
 
 

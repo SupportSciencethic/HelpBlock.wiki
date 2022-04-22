@@ -3,7 +3,7 @@
 **Sciencéthic** a développé, pour vous aider dans la programmation, un panel de blocs afin de réaliser des programmes compatible Plug'Uino® Py :
 
    * [Capteurs](https://github.com/SupportSciencethic/HelpBlock/wiki/Capteurs)
-   * TPs
+   * [Travaux Pratiques](https://github.com/SupportSciencethic/HelpBlock/wiki/Travaux-Pratiques)
 
 Vous trouverez de l'aide pour réaliser les TPs ainsi que de comprendre la logique d'utilisation de l'application.
 

@@ -22,4 +22,4 @@ Lorsque les fenêtres qui vous intéressent sont ouvertes, il suffit de lancer l
 
 ![image](https://user-images.githubusercontent.com/104063636/164717499-4586ffdd-87df-4f57-b4c5-6c53163e5b12.png)
 
-
+La valeur de retour est affichée sur le graphique ainsi que sur l'afficheur "Gros Chiffre"
